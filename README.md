@@ -1,6 +1,6 @@
 # İş Başvuru Formu - Flutter Projesi
 
-Bu proje, Flutter kullanılarak geliştirilmiş modern ve şık bir iş başvuru formudur.
+Bu proje, Flutter kullanılarak geliştirilmiş bir iş başvuru formudur.
 
 ## Uygulama Görseli
 ![Proje Ekran Görüntüsü](assets/ekran.png)
